@@ -13,7 +13,7 @@
 ### 대표 프로젝트
 
 **[💊 알약 탐지와 분류](https://github.com/kimdonghyeon18/ai-portfolio/tree/main/projects/pill-detection)** (5인 팀, 모델 실험 담당)
-- 학습 데이터에 없던 알약 18종을 찾아 보강하고, Kaggle Public 점수를 0.698에서 **1.000**으로 올렸습니다.
+- 학습 데이터에 없던 알약 18종을 찾아 보강하고, Kaggle Public 점수를 0.698에서 **1.000**으로 올렸습니다. Private 점수는 **0.99992**입니다.
 - 비슷한 사진을 빼고 다시 학습해도 0.996임을 확인했습니다.
 - `PyTorch` `YOLO11` `ResNet18` `OpenCV`
 

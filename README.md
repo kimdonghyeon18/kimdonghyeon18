@@ -1,6 +1,6 @@
 ## 안녕하세요, 김동현입니다
 
-AI 엔지니어 부트캠프에서 머신러닝과 딥러닝을 공부하고 있습니다.
+컴퓨터비전을 중심으로 공부하는 AI 엔지니어 지망생입니다.
 모델을 돌려 보는 데서 멈추지 않고, **왜 그 방법을 골랐고 결과를 어떻게 믿을 수 있는지** 설명할 수 있는 엔지니어가 되려고 합니다.
 
 ### 이렇게 일합니다
@@ -10,24 +10,27 @@ AI 엔지니어 부트캠프에서 머신러닝과 딥러닝을 공부하고 있
 - **점수 뒤의 오답:** 전체 정확도보다 어떤 집단에서 예측이 틀렸는지를 먼저 봅니다.
 - **한계도 기록:** 무엇이 안 됐고 다음에 무엇을 해 볼지까지 남깁니다.
 
-### 프로젝트
+### 대표 프로젝트
 
-| 프로젝트 | 한 줄 요약 |
-| --- | --- |
-| [💊 알약 탐지와 분류](https://github.com/kimdonghyeon18/ai-portfolio/tree/main/projects/pill-detection) (5인 팀) | 학습 데이터에 없던 알약 18종을 찾아 보강해 0.747 → **0.957**, 이후 Kaggle Public **1.000**을 기록하고 데이터 누수까지 검증 |
-| [🏨 호텔 예약 취소 분석](https://github.com/kimdonghyeon18/ai-portfolio/tree/main/projects/hotel-cancellation) | 예약 11만 건에서 다른 요인으로 나눠 봐도 유지되는 취소 요인 5개를 찾아, 호텔별 대응 우선순위 제안 |
-| [🚢 타이타닉 생존자 예측](https://github.com/kimdonghyeon18/ai-portfolio/tree/main/projects/titanic-survival) | 교차검증 1위 모델이 리더보드에서 기준선보다 낮았던 원인을 오답 분석으로 찾아, 0.761 → **0.787**로 개선 |
-| [📄 문서 이미지 노이즈 제거](https://github.com/kimdonghyeon18/ai-portfolio/tree/main/projects/document-denoising) | 층을 늘린 모델이 "모두 흰색"에 갇힌 원인을 학습률에서 찾고, U-Net 오토인코더로 RMSE 0.1551 → **0.0128** (Kaggle 0.01837) |
+**[💊 알약 탐지와 분류](https://github.com/kimdonghyeon18/ai-portfolio/tree/main/projects/pill-detection)** (5인 팀, 모델 실험 담당)
+- 학습 데이터에 없던 알약 18종을 찾아 보강하고, Kaggle Public 점수를 0.698에서 **1.000**으로 올렸습니다.
+- 비슷한 사진을 빼고 다시 학습해도 0.996임을 확인했습니다.
+- `PyTorch` `YOLO11` `ResNet18` `OpenCV`
+
+**[📄 문서 이미지 노이즈 제거](https://github.com/kimdonghyeon18/ai-portfolio/tree/main/projects/document-denoising)** (개인) · [웹 데모](https://huggingface.co/spaces/donyeon/document_denoising)
+- U-Net 오토인코더로 검증 RMSE를 0.1551에서 **0.0128**로 낮췄습니다.
+- 모델을 ONNX로 바꿔 서버 없이 브라우저에서 실행되게 배포했습니다.
+- `PyTorch` `ONNX` `ONNX Runtime Web` `Gradio`
+
+**그 밖의 프로젝트**
+- [🚢 타이타닉 생존자 예측](https://github.com/kimdonghyeon18/ai-portfolio/tree/main/projects/titanic-survival): 과적합 원인을 오답에서 찾아 0.761에서 **0.787**로 개선
+- [🏨 호텔 예약 취소 분석](https://github.com/kimdonghyeon18/ai-portfolio/tree/main/projects/hotel-cancellation): 예약 11만 건에서 취소 요인 5개를 찾아 대응 순서 제안
 
 ### 기술
 
-- **언어·분석:** Python · pandas · NumPy · matplotlib · seaborn
-- **머신러닝:** scikit-learn (Pipeline, 교차검증, 하이퍼파라미터 튜닝, 앙상블)
-- **딥러닝:** PyTorch (CNN 오토인코더 · U-Net · LSTM 오토인코더 · ResNet 분류), YOLO11 객체 탐지
-- **배포:** Gradio 데모 앱
+- **딥러닝:** PyTorch (U-Net, 오토인코더, LSTM, ResNet), YOLO11 객체 탐지
+- **데이터·머신러닝:** Python, NumPy, pandas, OpenCV, scikit-learn, matplotlib
+- **배포:** ONNX, ONNX Runtime Web, Gradio, Hugging Face Spaces
+- **협업:** Git, GitHub ([팀 프로젝트에서 PR 26건 병합](https://github.com/spy630-ux/AI_16_Part2/pulls?q=is%3Apr+author%3Akimdonghyeon18+is%3Amerged))
 
-### 지금 배우는 것
-
-딥러닝 기본기(PyTorch · CNN · RNN · AutoEncoder) ✅ → **컴퓨터비전**(분류 · 객체 인식 · 세그멘테이션) → 팀 프로젝트(알약 탐지) ✅
-
-📚 학습 기록: [ai-portfolio](https://github.com/kimdonghyeon18/ai-portfolio)
+📚 전체 기록: [ai-portfolio](https://github.com/kimdonghyeon18/ai-portfolio)
